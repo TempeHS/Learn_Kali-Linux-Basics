@@ -138,7 +138,7 @@ answer:
 | [ICANN Lookup](https://lookup.icann.org/)                       | Public domain registration information                       |
 | [crt.sh](https://crt.sh/)                                       | Certificate records that may reveal subdomains               |
 | [Archive.today](https://archive.ph/)                            | Archived pages that may be missing from the Wayback Machine  |
-| [OpenSky Network](https://opensky-network.org/network/explorer) | Live and historical aircraft movements from public feeds     |
+| [OpenSky Network](https://opensky-network.org/data/)           | Live and historical aircraft movements from public feeds     |
 | [OpenRailwayMap](https://www.openrailwaymap.org/)               | Railway lines, stations and infrastructure                   |
 | [VesselFinder](https://www.vesselfinder.com/)                   | Public ship positions and movement history                   |
 | [OSINT Framework](https://osintframework.com/)                  | Finding specialist tools after identifying the research task |

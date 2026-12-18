@@ -170,6 +170,6 @@ This project is licensed under the GNU General Public License v3.0 - see the
 
 - [Kali Linux](https://www.kali.org/)
 - [Kali Tools documentation](https://www.kali.org/tools/)
-- [Nmap public test server: scanme.nmap.org](http://scanme.nmap.org/)
+- [Nmap public test server: scanme.nmap.org](https://nmap.org/book/man-examples.html)
 - [DVWA (Damn Vulnerable Web Application)](https://github.com/digininja/DVWA)
 - [DVWA Docker image](https://github.com/digininja/DVWA/pkgs/container/dvwa)
